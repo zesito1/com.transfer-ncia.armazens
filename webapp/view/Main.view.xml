@@ -19,6 +19,7 @@
                             id="selectPlanta"
                             selectedKey="{view>/plantaSelecionada}"
                             width="100%"
+                            enabled="false"
                             change=".onPlantaChange" />
                         <Label
                             text="Depósito Destino:"
